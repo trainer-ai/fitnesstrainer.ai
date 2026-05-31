@@ -1,5 +1,3 @@
-# fitnesstrainer.ai
-вас личный фитнес тренер
 <!DOCTYPE html>
 <html lang="ru">
 <head>
